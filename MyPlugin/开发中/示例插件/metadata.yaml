@@ -1,0 +1,7 @@
+name: astrbot_plugin_example
+display_name: 示例插件
+desc: 一个简单的示例插件，用于演示插件开发的基本结构。
+short_desc: 简单的示例插件
+author: YourName
+version: 0.1.0
+repo: https://github.com/yourname/astrbot_plugin_example
